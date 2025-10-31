@@ -1,0 +1,11 @@
+# Vertex AI용 필수 패키지
+
+# Google GenAI SDK (Vertex AI 지원)
+google-genai>=0.3.0
+
+# 필수 의존성
+google-auth>=2.23.0
+google-cloud-storage>=2.10.0
+
+# 선택적: 더 나은 출력 표시
+colorama>=0.4.6
